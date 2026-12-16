@@ -1,5 +1,5 @@
 const prefix='pokemon-adventures-tavolo-'
-const current=prefix+'10e77be544ec'
+const current=prefix+'4b675ebe6bb9'
 const files=['./','./invito.png','./manifest.webmanifest','./icona-180.png','./icona-192.png','./icona-512.png','./licenze.txt']
 const addresses=new Set(files.map(item=>new URL(item,self.registration.scope).href))
 self.addEventListener('install',event=>{
